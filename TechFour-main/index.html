@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Four | Inicio</title>
+  <link rel="shortcut icon" type="imagem/x-icon" href="img/icon.png" />
+  <link rel="stylesheet" href="estilo/bootstrap.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.2/css/all.css" />
+  <link rel="stylesheet" href="estilo/style.css" />
+
+  <style>
+    body {
+      background: #fff;
+    }
+
+    /* Estilos para dispositivos móveis */
+    @media screen and (max-width: 480px),
+    screen and (max-height: 480px) {
+      .form-wrapper.container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+
+      .user.signup .form-box,
+      .user.login .form-box {
+        width: 100%;
+      }
+
+      .user.signup .form-box .top,
+      .user.login .form-box .top {
+        text-align: center;
+      }
+
+      .user.signup .form-box form,
+      .user.login .form-box form {
+        width: 100%;
+      }
+
+      .user.signup .form-box form h2,
+      .user.login .form-box form h2,
+      .user.signup .form-box form p,
+      .user.login .form-box form p {
+        text-align: center;
+      }
+
+      .user.signup .form-box form .row,
+      .user.login .form-box form .row {
+        flex-direction: column;
+      }
+
+      .user.signup .form-box form .col,
+      .user.login .form-box form .col {
+        margin-bottom: 25px;
+      }
+
+      .user.signup .form-box form .inputbox,
+      .user.login .form-box form .inputbox {
+        width: 100%;
+      }
+
+      .user.signup .form-box form .inputbox:last-child,
+      .user.login .form-box form .inputbox:last-child {
+        margin-bottom: 0;
+      }
+
+      .user.signup .form-box form .inputbox span,
+      .user.login .form-box form .inputbox span {
+        left: auto;
+        right: 20px;
+        transition: none;
+        /* Removendo a transição de animação */
+      }
+
+      .user.signup .form-box form .inputbox [type="submit"],
+      .user.login .form-box form .inputbox [type="submit"] {
+        width: 100%;
+        transform: translateX(0) translateY(0);
+        /* Removendo a transformação de posição */
+        font-size: 1em;
+        /* Ajustando o tamanho da fonte */
+        border-radius: 10px;
+        /* Adicionando borda arredondada */
+      }
+
+      .user.signup .form-box form .inputbox:last-child,
+      .user.login .form-box form .inputbox:last-child {
+        margin-bottom: 30px;
+      }
+
+      .user-form .close-form {
+        display: flex;
+        justify-content: flex-start;
+        padding: 10px;
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        z-index: 1;
+      }
+
+      .user.signup .img-box,
+      .user.login .img-box {
+        display: none;
+      }
+
+      .user.signup .form-box form .inputbox [type="submit"] {
+        background: #e62d6a;
+        color: #fff;
+        border: none;
+      }
+
+      .user.signup .form-box form .inputbox [type="submit"]:hover {
+        background: #ffc107;
+      }
+    }
+  </style>
+</head>
+
+<body style="position: absolute;">
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <script
+    src="https://cpwebassets.codepen.io/assets/common/stopExecutionOnTimeout-2c7831bb44f98c1391d6a4ffda0e1fd302503391ca806e7fcc7b9b87197aec26.js"></script>
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+  <div class="scroll-up-btn">
+    <ion-icon name="chevron-up-outline"></ion-icon>
+  </div>
+
+  <section id="inicio">
+    <nav class="navbar navbar-expand-lg fixed-top navbarLDS">
+      <div class="container-fluid max-width">
+        <a class="navbar-brand logo" href="#" style="color: #1a63c0">
+          <img id="logoImg" src="img/TechFour.png" alt="Logo do Tech Four" height="100" width="auto">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 menu">
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#planos">Planos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#funcionalidades">Funcionalidades</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#servicos">Serviços</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="download.html">Downloads</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contato</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+
+  <section id="home" class="section-bubble1" style="margin-top: 80px">
+    <div class="container">
+      <div class="header">
+        <div class="section-bubble1-content">
+          <div class="text-1">Olá!</div>
+          <div class="text-2">Caro usuário,</div>
+          <div class="text-3">
+            Seja bem vindo <span class="typing"></span>
+          </div>
+          <a href="download.html">Ver contéudos do projeto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="planos" class="section-bubble2">
+    <div class="container">
+      <h1 class="text-center">Assinaturas</h1>
+      <script async src="https://js.stripe.com/v3/pricing-table.js"></script>
+      <stripe-pricing-table pricing-table-id="prctbl_1NKSP9JYfRYPPjWbqKL3MLJm"
+        publishable-key="pk_live_51KsqWPJYfRYPPjWbTOErQ4MsApnIoTGfFuIKaJsYLzhUfQEvbrAtLImLijAscrPNGVrO8Lab2K0JHAK5tDoNhlsc00tZl9RtrE">
+      </stripe-pricing-table>
+    </div>
+  </section>
+
+  <section class="funcionalidades section-bubble1" id="funcionalidades">
+    <div class="container-fluid">
+      <h2 class="title">Funcionalidades</h2>
+      <div class="row">
+        <div class="col-md-5 my-auto mx-auto">
+          <img src="img/trilha.png" width="100%" height="100%" alt="" />
+        </div>
+        <div class="col-md-7 my-auto mx-auto">
+          <h4 class="titulo-func">Trilhas e Cursos</h4>
+          <p class="text-justify">
+            Nossa plataforma conta com cursos, trilhas e treinamentos disponibilizados pela empresa contratante, todos
+            voltados para alcançar um ambiente mais diverso e inclusivo. Os conteúdos poderão conter materiais, vídeos e
+            questionários. E ao final, haverá uma certificação da conclusão do treinamento e um ranking, para conhecer
+            os mais ativos e suas respectivas colocações gerais.
+          </p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-7 my-auto mx-auto">
+          <h4 class="titulo-func">Ao Vivo</h4>
+          <p class="text-justify">
+            Haverá transmissões ao vivo, com bate-papos, debates e palestras sobre o tema. A possibilidade de haver
+            vídeos ao vivo traz um ambiente propício para conhecer e dialogar com novas pessoas via chat, contribuindo
+            para o networking, novas perspectivas e conhecimentos.
+          </p>
+        </div>
+        <div class="col-md-5 my-auto mx-auto">
+          <img src="img/aoVivo.png" width="100%" height="100%" alt="" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-5 my-auto mx-auto">
+          <img src="img/denuncia.png" width="100%" height="100%" alt="" />
+        </div>
+        <div class="col-md-7 my-auto mx-auto">
+          <h4 class="titulo-func">Denúncias anônimas</h4>
+          <p class="text-justify">
+            Existem muitas situações desconfortáveis dentro de um ambiente, e queremos ajudar a minimizá-las. Na aba de
+            denúncia, poderão ser relatadas situações que precisam ser revistas e corrigidas. Elas podem ser anônimas
+            caso o
+            usuário opte por isso, e todas essas denúncias poderão ser vistas apenas pela equipe responsável pelo
+            gerenciamento dessas informações.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bubble2" id="servicos">
+    <div class="container">
+      <div class="max-width">
+        <h2 class="title" style="color: #fff;">Serviços</h2>
+        <div class="serv-content">
+          <div class="card">
+            <div class="box">
+              <ion-icon name="brush-outline"></ion-icon>
+              <div class="text">Trilhas</div>
+              <p>
+                Com as trilhas seus colaboradores poderam realizar atividades e cursos sobre diversidade e inclusão.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="box">
+              <ion-icon name="trending-up-outline"></ion-icon>
+              <div class="text">Dashboards</div>
+              <p>
+                Nosso sistema conta com Dashboards e relatórios para avaliar as atividades e o desempenho de seus
+                colaboradores.
+
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="box">
+              <ion-icon name="code-outline"></ion-icon>
+              <div class="text">Denuncias</div>
+              <p>
+                Contamos com um sistema de denuncias onde o colaborador pode denunciar de forma anonima situações de
+                desrespeito.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Sessão contato-->
+  <section class="contact section-bubble1" id="contact">
+    <div class="container">
+      <h2 class="title">Contato</h2>
+      <div class="row">
+        <div class="contact-content col-md-6">
+          <div class="col">
+            <div class="row">
+              <div class="col info">
+                <div class="head">Nome</div>
+                <div class="sub-title">Tech Four</div>
+              </div>
+              <div class="col">
+                <ion-icon name="person-outline"></ion-icon>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col info">
+                <div class="head">Endereço</div>
+                <div class="sub-title">São Vicente, SP</div>
+              </div>
+              <div class="col">
+                <ion-icon name="earth-outline"></ion-icon>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col info">
+                <div class="head">Email</div>
+                <div class="sub-title">
+                  <a href="mailto:contato@techfour.com.br">
+                    contato@techfour.com.br
+                  </a>
+                </div>
+              </div>
+              <div class="col">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col info">
+                <div class="head">Telefone (WhatsApp)</div>
+                <div class="sub-title">
+                  <a href="https://wa.me/5513996581756?text=Ol%C3%A1%2C+Wesley%21+Podemos+conversar%3F">
+                    (13) 99658-1756
+                  </a>
+                </div>
+              </div>
+              <div class="col">
+                <ion-icon name="call-outline"></ion-icon>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text">Mensagem</div>
+          <form method="">
+            <div class="fields">
+              <div class="row">
+                <div class="col">
+                  <div class="field name">
+                    <input type="text" placeholder="Nome" required />
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="field">
+                    <input type="text" placeholder="Sobrenome" required />
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <input type="email" placeholder="Email" required />
+                </div>
+              </div>
+              <div class="row">
+                <div class="field textarea">
+                  <textarea cols="30" rows="10" placeholder="Escrever...." required></textarea>
+                </div>
+              </div>
+              <div class="button">
+                <button type="submit">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bubble3">
+    <footer class="footer navbar-fixed-bottom">
+      <div class="footer">
+        <div class="footer-container">
+          <div class="row">
+            <div class="footer-col col">
+              <h4>TECH FOUR</h4>
+              <div class="social-links">
+                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+              <h4></h4>
+              <ul class="list-contact" style="padding: 0">
+                <li>
+                  <a href="#"><i class="fas fa-clock"></i> Segunda a sexta 8h às 12h e
+                    das 14h às 18h</a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-whatsapp"></i> (13) 99999-0509</a>
+                </li>
+                <li>
+                  <a href="#"><i class="fas fa-envelope"></i>
+                    contato@techfour.com.br</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer-col col" style="margin-left: 7%">
+              <h4>INSTITUCIONAL</h4>
+              <ul style="padding: 0">
+                <li><a href="#">Quem somos</a></li>
+                <li><a href="#">Localização</a></li>
+                <li><a href="#">Nossa loja</a></li>
+              </ul>
+            </div>
+            <div class="footer-col col">
+              <h4>AJUDA</h4>
+              <ul style="padding: 0">
+                <li><a href="#">Fale conosco</a></li>
+                <li><a href="#">Termos de aceite</a></li>
+                <li><a href="#">Políticas de Privacidade</a></li>
+              </ul>
+            </div>
+            <div class="footer-col col">
+              <h4>DÚVIDAS</h4>
+              <ul style="padding: 0">
+                <li><a href="#">Entrega</a></li>
+                <li><a href="#">Garantia</a></li>
+                <li><a href="#">Como comprar</a></li>
+                <li><a href="#">Formas de Pagamento</a></li>
+                <li><a href="#">Sobre Boletos</a></li>
+              </ul>
+            </div>
+          </div>
+          <ul class="payment-methods" style="margin-top: 20px">
+            <li><i class="fab fa-cc-visa"></i></li>
+            <li><i class="fab fa-cc-mastercard"></i></li>
+            <li><i class="fab fa-cc-amex"></i></li>
+            <li><i class="fab fa-cc-discover"></i></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-fim">
+        <p>&copy; 2023 Tech Four. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </section>
+
+  <script>
+    window.addEventListener('scroll', function () {
+      var logoImg = document.getElementById('logoImg');
+      var navbar = document.querySelector('.navbarLDS');
+
+      if (window.scrollY > 0) {
+        logoImg.src = 'img/TechFour_black.png';
+        navbar.classList.add('sticky');
+      } else {
+        logoImg.src = 'img/TechFour.png';
+        navbar.classList.remove('sticky');
+      }
+    });
+  </script>
+
+  <!-- IMPORTAÇÕES IMPORTANTES -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+    crossorigin="anonymous"></script>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/Main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
+    crossorigin="anonymous"></script>
+  <script src="js/login.js"></script>
+
+</html>

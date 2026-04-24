@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Four | Downloads</title>
+    <link rel="shortcut icon" type="imagem/x-icon" href="img/icon.png" />
+    <link rel="stylesheet" href="estilo/bootstrap.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.2/css/all.css" />
+    <link rel="stylesheet" href="estilo/style.css" />
+
+    <style>
+        body {
+            background: #fff;
+        }
+
+        /* Estilos para dispositivos móveis */
+        @media screen and (max-width: 480px),
+        screen and (max-height: 480px) {
+            .form-wrapper.container {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+            }
+
+            .user.signup .form-box,
+            .user.login .form-box {
+                width: 100%;
+            }
+
+            .user.signup .form-box .top,
+            .user.login .form-box .top {
+                text-align: center;
+            }
+
+            .user.signup .form-box form,
+            .user.login .form-box form {
+                width: 100%;
+            }
+
+            .user.signup .form-box form h2,
+            .user.login .form-box form h2,
+            .user.signup .form-box form p,
+            .user.login .form-box form p {
+                text-align: center;
+            }
+
+            .user.signup .form-box form .row,
+            .user.login .form-box form .row {
+                flex-direction: column;
+            }
+
+            .user.signup .form-box form .col,
+            .user.login .form-box form .col {
+                margin-bottom: 25px;
+            }
+
+            .user.signup .form-box form .inputbox,
+            .user.login .form-box form .inputbox {
+                width: 100%;
+            }
+
+            .user.signup .form-box form .inputbox:last-child,
+            .user.login .form-box form .inputbox:last-child {
+                margin-bottom: 0;
+            }
+
+            .user.signup .form-box form .inputbox span,
+            .user.login .form-box form .inputbox span {
+                left: auto;
+                right: 20px;
+                transition: none;
+                /* Removendo a transição de animação */
+            }
+
+            .user.signup .form-box form .inputbox [type="submit"],
+            .user.login .form-box form .inputbox [type="submit"] {
+                width: 100%;
+                transform: translateX(0) translateY(0);
+                /* Removendo a transformação de posição */
+                font-size: 1em;
+                /* Ajustando o tamanho da fonte */
+                border-radius: 10px;
+                /* Adicionando borda arredondada */
+            }
+
+            .user.signup .form-box form .inputbox:last-child,
+            .user.login .form-box form .inputbox:last-child {
+                margin-bottom: 30px;
+            }
+
+            .user-form .close-form {
+                display: flex;
+                justify-content: flex-start;
+                padding: 10px;
+                position: absolute;
+                top: 10px;
+                left: 10px;
+                z-index: 1;
+            }
+
+            .user.signup .img-box,
+            .user.login .img-box {
+                display: none;
+            }
+
+            .user.signup .form-box form .inputbox [type="submit"] {
+                background: #e62d6a;
+                color: #fff;
+                border: none;
+            }
+
+            .user.signup .form-box form .inputbox [type="submit"]:hover {
+                background: #ffc107;
+            }
+        }
+    </style>
+</head>
+
+<body style="position: absolute;">
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script
+        src="https://cpwebassets.codepen.io/assets/common/stopExecutionOnTimeout-2c7831bb44f98c1391d6a4ffda0e1fd302503391ca806e7fcc7b9b87197aec26.js"></script>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <div class="scroll-up-btn">
+        <ion-icon name="chevron-up-outline"></ion-icon>
+    </div>
+
+    <section id="inicio">
+        <nav class="navbar navbar-expand-lg fixed-top navbarLDS">
+            <div class="container-fluid max-width">
+                <a class="navbar-brand logo" href="#" style="color: #1a63c0">
+                    <img id="logoImg" src="img/TechFour.png" alt="Logo do Tech Four" height="100" width="auto">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 menu">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#planos">Planos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#funcionalidades">Funcionalidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#servicos">Serviços</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="download.html">Downloads</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#contact">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <section id="home" class="section-bubble1" style="margin-top: 80px">
+        <div class="container">
+            <div class="header">
+                <div class="section-bubble1-content">
+                    <div class="text-1">Olá!</div>
+                    <div class="text-2">Caro usuário,</div>
+                    <div class="text-3">
+                        Seja bem vindo <span class="typing"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-bubble2">
+        <div class="container">
+            <h1 class="text-center">Sobre o projeto</h1>
+            <div class="container-sobre" style="display: flex; align-items: center;">
+                <img src="img/TechFour.png" alt="" style="width: 400px; flex-shrink: 0;">
+                <p style="margin-left: 40px; margin-right: 40px; text-align: justify; margin-top: 40px;">A Tech Four tem
+                    como objetivo criar uma plataforma para ajudar os funcionários da empresa contratante a aprender
+                    mais sobre diversidade e inclusão. Isso será feito por meio de palestras, cursos e trilhas de
+                    aprendizado divertidas. Além disso, os funcionários podem denunciar situações preconceituosas
+                    anonimamente para manter sua privacidade e segurança.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="funcionalidades section-bubble1" id="funcionalidades">
+        <div class="container-fluid">
+            <h2 class="title">Conteúdo</h2>
+            <div class="row">
+                <div class="col-md-5 my-auto mx-auto">
+                    <img src="img/doc.png" width="50%" height="50%" alt="" />
+                </div>
+                <div class="col-md-7 my-auto mx-auto">
+                    <h4 class="titulo-func">Documento técnico</h4>
+                    <p class="text-justify">
+                        Este documento contém informações técnicas detalhadas sobre o projeto, abrangendo aspectos como
+                        o modelo conceitual do banco de dados, casos de uso, diagramas e requisitos funcionais e
+                        requisitos não funcionais. Essas informações técnicas são essenciais para entender a arquitetura
+                        e o funcionamento do projeto, permitindo uma visão mais clara e abrangente de todos os elementos
+                        envolvidos.
+                    </p>
+                    <a class="botaoDownload" href="img/TechFour.pdf" download>Download do Documento</a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-7 my-auto mx-auto">
+                    <h4 class="titulo-func">
+                        Apostila Diversidade e Inclusão
+                    </h4>
+                    <p class="text-justify">
+                        Com nossa apostila, oferecemos a oportunidade de aprofundar seus conhecimentos sobre diversidade
+                        e inclusão. O conteúdo aborda uma ampla gama de tópicos relevantes, incluindo discriminação,
+                        preconceito, cultura, diversidade, liderança e muito mais. Nossa apostila é uma fonte abrangente
+                        de informações que visa promover uma compreensão mais profunda e uma abordagem inclusiva em
+                        relação a esses temas importantes.
+                    </p>
+                    <a class="botaoDownload" href="img/apostila.pdf" download>Download da Apostila</a>
+                </div>
+                <div class="col-md-5 my-auto mx-auto">
+                    <img src="img/capaApostila.jpg" width="70%" height="70%" alt="" />
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-5 my-auto mx-auto">
+                    <img src="img/Diversidade e inclusão.png" width="70%" height="70%" alt="" />
+                </div>
+                <div class="col-md-7 my-auto mx-auto">
+                    <h4 class="titulo-func">Panfleto TechFour</h4>
+                    <p class="text-justify">
+                        Temos um panfleto informativo que contém detalhes sobre o nosso projeto, objetivos, serviços e
+                        muito mais! Faça o download do nosso panfleto para obter uma visão mais detalhada e abrangente.
+                    </p>
+                    <a class="botaoDownload" href="img/Diversidade e inclusão.png" download>Download do panfleto</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section-bubble2" id="servicos">
+        <div class="container">
+            <div class="max-width">
+                <h2 class="title" style="color: #fff;">Missão, visão e valores</h2>
+                <div class="serv-content">
+                    <div class="card card-equal-height">
+                        <div class="box">
+                            <ion-icon name="bulb-outline"></ion-icon>
+                            <div class="text">Missão</div>
+                            <p>
+                                Nossa missão é promover a diversidade e a inclusão, criando um ambiente igualitário onde
+                                todas as pessoas são valorizadas, respeitadas e têm oportunidades iguais de
+                                desenvolvimento pessoal e profissional. Buscamos construir uma sociedade mais justa e
+                                equitativa, onde todas as formas de diversidade são celebradas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card card-equal-height">
+                        <div class="box">
+                            <ion-icon name="trending-up-outline"></ion-icon>
+                            <div class="text">Visão</div>
+                            <p>
+                                Nossa visão é ser uma plataforma líder em diversidade e inclusão, promovendo a igualdade
+                                de oportunidades e a valorização das diferenças. Nosso objetivo é ser um agente de
+                                transformação, promovendo um mundo onde a diversidade seja valorizada e todos prosperem.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card card-equal-height">
+                        <div class="box">
+                            <ion-icon name="heart-outline"></ion-icon>
+                            <div class="text" style="height: 50px">Valores</div>
+                            <p>
+                                Acreditamos na importância de compreender as experiências e perspectivas dos outros.
+                                Cultivamos um ambiente acolhedor e empático, onde as pessoas podem se expressar
+                                livremente e sentir-se seguras para compartilhar suas histórias e contribuições
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Sessão contato-->
+    <section class="contact section-bubble1" id="contact">
+        <div class="container">
+            <h2 class="title">Integrantes</h2>
+
+            <div class="integrantes-container">
+                <div class="integrante">
+                    <img src="img/gustavo.png" alt="Gustavo Freitas">
+                    <div class="info">
+                        <h3 class="nome">Gustavo Freitas</h3>
+                        <p>Estudante Técnico - DS</p>
+                        <p>Aluno do curso técnico em desenvolvimento de sistemas pela ETEC Doutora Ruth Cardoso. Possui
+                            experiência na área de tecnologia desde os 16 anos, atuando como suporte em diferentes
+                            empresas, como Brasil Terminal Portuário e na FORTEC - Escola e Faculdade.</p>
+                    </div>
+                </div>
+                <div class="integrante">
+                    <img src="img/Maria.png" alt="Maria Vitória">
+                    <div class="info">
+                        <h3 class="nome">Maria Vitória</h3>
+                        <p>Estudante Técnico - DS</p>
+                        <p>Estudante do ensino médio na ETEC Doutora Ruth Cardoso e do curso técnico de desenvolvimento
+                            de sistemas. Além disso, é participante de diversos trabalhos e projetos extracurriculares
+                            em sua escola com foco em diferentes áreas, como amparo social.</p>
+                    </div>
+                </div>
+                <div class="integrante">
+                    <img src="img/pedro.png" alt="Pedro Coelho">
+                    <div class="info">
+                        <h3 class="nome">Pedro Coelho</h3>
+                        <p>Estudante Fatec - ADS</p>
+                        <p>Estudante de análise e desenvolvimento de sistemas pela FATEC Praia Grande e técnico de
+                            desenvolvimento de sistemas pela ETEC Doutora Ruth Cardoso. Atualmente atua como estagiário
+                            de suporte pela AGE TECNOLOGY, empresa fabricante do software SOC e MAESTRO BPM.</p>
+                    </div>
+                </div>
+                <div class="integrante">
+                    <img src="img/wesley.jpg" alt="Wesley Goulart">
+                    <div class="info">
+                        <h3 class="nome">Wesley Goulart</h3>
+                        <p>Desenvolvedor FullStack Jr - TOTVS</p>
+                        <p>Desenvolvedor full-stack na empresa TOTVS e estudante do curso técnico de desenvolvimento de
+                            sistemas pela ETEC Doutora Ruth Cardoso. Atua em diversos projetos na área de
+                            desenvolvimento, além de possuir experiência em suporte no ramo de tecnologia.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 class="title" style="margin-top: 15%;">Apoiadores da diversidade e inclusão</h2><br>
+                <section class="danni">
+                    <div class="video-danni">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/52jwtCk16AY"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen style="margin-top: 5%;"></iframe>
+                    </div>
+                    <div class="text-danni">
+                        <img src="img/icons8-microsoft-100.png" style="width: 40px; margin-left: 53%; margin-top: 8%;" alt="">
+                        <p class="titulo-danni">Danni Mnitentag - Líder de diversidade da Microsoft</p>
+                        <p class="descricao-danni">Danni Mnitentag é vice-presidente da área de Parceiro e Canais da Microsoft Brasil, ele foi convidado pela TechFour para falar sobre a relevância do assunto socialmente e no ambiente corporativo. Veja mais no vídeo.</p>
+                    </div>
+                </section>
+
+                <section class="heloisa">
+                    <div class="video-heloisa">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/EQU-YNgG27w"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen style="margin-top: 5%;"></iframe>
+                    </div>
+                    <div class="text-vanessa">
+                        <img src="img/suzano-logo-1.png" style="width: 40px; margin-left: 53%; margin-top: 8%;" alt="">
+                        <p class="titulo-heloisa">Heloisa Amurov - Líder de diversidade na Suzano</p>
+                        <p class="descricao-heloisa">Heloísa Hamurov é líder de diversidade e inclusão na Suzano. Ela foi convidada pela TechFour para comentar sobre a importância da Diversidade e Inclusão no mundo corporativo.</p>
+                    </div>
+                </section>
+        </div>
+    </section>
+
+
+
+
+    <section class="section-bubble3">
+        <footer class="footer navbar-fixed-bottom">
+            <div class="footer">
+                <div class="footer-container">
+                    <div class="row">
+                        <div class="footer-col col">
+                            <h4>TECH FOUR</h4>
+                            <div class="social-links">
+                                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                            <h4></h4>
+                            <ul class="list-contact" style="padding: 0">
+                                <li>
+                                    <a href="#"><i class="fas fa-clock"></i> Segunda a sexta 8h às 12h e
+                                        das 14h às 18h</a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fab fa-whatsapp"></i> (13) 99999-0509</a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fas fa-envelope"></i>
+                                        contato@techfour.com.br</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-col col" style="margin-left: 7%">
+                            <h4>INSTITUCIONAL</h4>
+                            <ul style="padding: 0">
+                                <li><a href="#">Quem somos</a></li>
+                                <li><a href="#">Localização</a></li>
+                                <li><a href="#">Nossa loja</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col col">
+                            <h4>AJUDA</h4>
+                            <ul style="padding: 0">
+                                <li><a href="#">Fale conosco</a></li>
+                                <li><a href="#">Termos de aceite</a></li>
+                                <li><a href="#">Políticas de Privacidade</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col col">
+                            <h4>DÚVIDAS</h4>
+                            <ul style="padding: 0">
+                                <li><a href="#">Entrega</a></li>
+                                <li><a href="#">Garantia</a></li>
+                                <li><a href="#">Como comprar</a></li>
+                                <li><a href="#">Formas de Pagamento</a></li>
+                                <li><a href="#">Sobre Boletos</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <ul class="payment-methods" style="margin-top: 20px">
+                        <li><i class="fab fa-cc-visa"></i></li>
+                        <li><i class="fab fa-cc-mastercard"></i></li>
+                        <li><i class="fab fa-cc-amex"></i></li>
+                        <li><i class="fab fa-cc-discover"></i></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-fim">
+                <p>&copy; 2023 Tech Four. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </section>
+
+    <script>
+        window.addEventListener('scroll', function () {
+            var logoImg = document.getElementById('logoImg');
+            var navbar = document.querySelector('.navbarLDS');
+
+            if (window.scrollY > 0) {
+                logoImg.src = 'img/TechFour_black.png';
+                navbar.classList.add('sticky');
+            } else {
+                logoImg.src = 'img/TechFour.png';
+                navbar.classList.remove('sticky');
+            }
+        });
+    </script>
+
+    <!-- IMPORTAÇÕES IMPORTANTES -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/download.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
+        crossorigin="anonymous"></script>
+    <script src="js/login.js"></script>
+
+</html>
